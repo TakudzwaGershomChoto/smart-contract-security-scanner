@@ -50,6 +50,7 @@ A web application that performs **automated on-chain security scans** for smart 
    - Table of individual risk checks (name, detected: yes/no, description)
    - Contract metadata section
 5. Loading and error states are handled automatically
+<img width="951" height="569" alt="78c5b84b3e6ba1cf565bd73526243bc6" src="https://github.com/user-attachments/assets/cf977241-9723-4981-878d-0b77e53b4997" />
 
 ---
 
