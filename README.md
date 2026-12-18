@@ -1,9 +1,9 @@
 # 🛡️ Smart Contract Security Scanner
 
-![Ethereum](https://img.shields.io/badge/-Ethereum-3C3C3D?logo=ethereum&logoColor=fff)
-![Tatum](https://img.shields.io/badge/-Tatum%20API-14B8A6?logo=tatum&logoColor=fff)
-![Security](https://img.shields.io/badge/Security-Contract%20Analysis-B91C1C?logo=shield&logoColor=fff)
-![Web3](https://img.shields.io/badge/Web3-Data%20API-1D4ED8?logo=web3.js&logoColor=fff)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=fff)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=fff)
+![Tailwind](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=fff)
+![Tatum](https://img.shields.io/badge/-Tatum%20API-14B8A6?logoColor=fff)
 
 > Automated on-chain security scanning for smart contracts — risk scores, honeypot detection, owner privileges, and more.
 
@@ -31,11 +31,12 @@ A web application that performs **automated on-chain security scans** for smart 
 
 ## Tech Stack
 
+- **Framework:** Next.js (React + TypeScript)
+- **Styling:** Tailwind CSS
 - **API:** Tatum Data API — `GET /v4/data/security/contract/risk`
   - Parameters: `chain`, `address`
   - Auth: `x-api-key` header (stored in environment variables — never hardcoded)
-- **UI:** Clean dashboard layout built with Tatum design components (Button, Input, Select, Card, Badge, Table, Progress Bar, Alert, Skeleton, Featured Icon, Tabs)
-- **Tooling:** Tatum AI Builder for initial scaffolding
+- **UI Components:** Tatum design system — Button, Input, Select, Card, Badge, Table, Progress Bar, Alert, Skeleton, Featured Icon, Tabs
 
 ---
 
@@ -63,7 +64,7 @@ cd smart-contract-security-scanner
 npm install
 
 # 3. Add your Tatum API key
-echo "TATUM_API_KEY=your_api_key_here" > .env
+echo "NEXT_PUBLIC_TATUM_API_KEY=your_api_key_here" > .env.local
 
 # 4. Run locally
 npm run dev
